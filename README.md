@@ -130,3 +130,9 @@ matches earlier critiques of point adjustment (Kim et al., AAAI 2022); this stud
 open detectors with both threshold settings.
 
 Kaggle CPU notebooks: `notebooks/telemetry_smap_cpu.ipynb`, `notebooks/telemetry_msl_cpu.ipynb`.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
