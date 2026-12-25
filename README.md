@@ -1,6 +1,7 @@
 # Spacecraft Telemetry Anomaly Evaluation, with the OrbitalOps operations prototype
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25132094.svg)](https://doi.org/10.5281/zenodo.25132094)
+[![tests](https://github.com/MHKhan50/spacecraft-telemetry-anomaly-evaluation/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/spacecraft-telemetry-anomaly-evaluation/actions/workflows/tests.yml)
 
 Version `0.1.0`: real-data study on SMAP and MSL telemetry, plus a synthetic operations prototype.
 
